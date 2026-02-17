@@ -1,0 +1,28 @@
+{
+  "type": "record",
+  "name": "TransactionUnified",
+  "namespace": "transactions.avro",
+  "fields": [
+    {"name": "id", "type": "int"},
+    {"name": "event_time", "type": "string"},
+
+    {
+      "name": "total_amount",
+      "type": "double",
+      "aliases": ["amount"],
+      "default": 0.0
+    },
+
+    {
+      "name": "user_email",
+      "type": "string",
+      "default": "unknown"
+    },
+
+    {
+      "name": "currency",
+      "type": "string",
+      "default": "USD"
+    }
+  ]
+}
